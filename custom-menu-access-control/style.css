@@ -1,0 +1,17 @@
+.cmac-rule-row {
+    border: 1px solid #ddd;
+    padding: 12px;
+    margin-bottom: 12px;
+    background: #fafafa;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.cmac-actions {
+    margin-top: 8px;
+}
+
+.cmac-actions button {
+    margin-right: 6px;
+}
